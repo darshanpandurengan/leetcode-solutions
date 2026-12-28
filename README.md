@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2600-k-items-with-the-maximum-sum](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2651-calculate-delayed-arrival-time](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2651-calculate-delayed-arrival-time) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2729-check-if-the-number-is-fascinating) |
+| [2739-total-distance-traveled](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2739-total-distance-traveled) |
 | [2748-number-of-beautiful-pairs](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -446,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2500-delete-greatest-value-in-each-row](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2679-sum-in-a-matrix](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [2739-total-distance-traveled](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2739-total-distance-traveled) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2899-last-visited-integers](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2899-last-visited-integers) |
 | [2974-minimum-number-game](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2974-minimum-number-game) |
