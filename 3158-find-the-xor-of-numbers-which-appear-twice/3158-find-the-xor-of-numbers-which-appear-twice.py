@@ -5,14 +5,9 @@ class Solution(object):
         :rtype: int
         """
         seen = set() 
-        res = None
+        res = 0
         for num in nums :
             if num in seen :
-                if res is None :
-                    res = num 
-                else :
-                    res = res ^ num 
+                res = res ^ num 
             seen.add(num)
-        if res is None :
-            return 0 
         return res
