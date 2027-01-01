@@ -9,12 +9,12 @@ class Solution(object):
         :type n: int
         :rtype: int
         """
-        left , right = 1 , n 
-        while left < right :
+        left = 1 
+        right = n 
+        while left < right : 
             mid = (left + right) // 2 
-            temp = isBadVersion(mid)
-            if not temp :
-                left = mid + 1 
-            else :
+            if isBadVersion(mid) : 
                 right = mid 
-        return left
+            else : 
+                left = mid + 1 
+        return left 
