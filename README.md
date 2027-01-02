@@ -402,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3142-check-if-grid-satisfies-conditions](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3179-find-the-n-th-value-after-k-seconds) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3200-maximum-height-of-a-triangle](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3200-maximum-height-of-a-triangle) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -615,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2506-count-pairs-of-similar-strings](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2748-number-of-beautiful-pairs](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2748-number-of-beautiful-pairs) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3467-transform-array-by-parity](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -699,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3242-design-neighbor-sum-service](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3242-design-neighbor-sum-service) |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/darshanpandurengan/leetcode-solutions/tree/master/3396-minimum-number-of-operations-to-make-elements-in-array-distinct) |
